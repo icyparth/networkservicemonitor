@@ -1,0 +1,4 @@
+timestamp,url,dns,tcp,tls,http_status,latency_ms,status,error
+2026-12-01T10:35:26.672247+00:00,http://127.0.0.1:33747/health,OK,OK,N/A,200,11.92,UP,
+2026-12-01T10:35:26.684677+00:00,http://127.0.0.1:33747/failure,OK,OK,N/A,503,11.17,DOWN,HTTP Error 503: Service Unavailable
+2026-12-01T10:35:26.696343+00:00,http://127.0.0.1:47335,OK,FAIL,N/A,,0.17,DOWN,[Errno 111] Connection refused
